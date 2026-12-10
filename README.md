@@ -1,26 +1,41 @@
-<h1 align="center">Hi 👋, I'm Kumar Akashdeep</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kadeep47&label=Profile%20views&color=0e75b6&style=flat" alt="kadeep47" /> </p>
+# Hi, I'm Kumar Akashdeep
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+Software developer working on **computer vision, LLM infrastructure and quant systems**. I build software that has to run outside a notebook: vision pipelines on edge GPUs, self-hosted LLM stacks, and numerical engines for bank risk reporting.
 
-- 💬 Ask me about **C++ and Rust**
+**Portfolio:** [kumar-akashdeep.vercel.app](https://kumar-akashdeep.vercel.app) · **LinkedIn:** [kadeep47](https://linkedin.com/in/kadeep47) · **Email:** kadeep47@gmail.com
 
-- 📫 How to reach me **kadeep47@gmail.com**
+## What I work on
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/kadeep47" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kadeep47" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/kadeep" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="kadeep" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/kadeep47" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="kadeep47" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/kadeep47" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="kadeep47" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/kadeep47" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="kadeep47" height="30" width="40" /></a>
-</p>
+**Software Developer, KoiReader Technologies** (Nov 2025 – present, remote)
+- Multi-camera frame acquisition and OCR tracking pipeline for an autonomous yard-inventory rover, with geometry that maps detected trailers to real-world parking slots.
+- Edge deployment on NVIDIA Jetson: Docker, camera streaming, GNSS/INS sensor integration.
+- Deployed an internal LLM/RAG chatbot end to end (OpenWebUI, API gateway, vLLM/Ollama on GPU).
+- Dockerised benchmarking service for ML models on edge devices (latency, memory, GPU reports).
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> </p>
+**Quantitative Developer, Acies LLP** (Dec 2023 – Oct 2025)
+- Multi-threaded cash-flow engine in C++ and Python (Dask) for an Asset-Liability Management platform used by banks and NBFCs; cut batch runtime by about 88%.
+- Basel III liquidity-risk reporting suite and a schema-validated data pipeline with automated quality checks.
+- Led and mentored a three-person squad (code reviews, test coverage, refactors).
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kadeep47&show_icons=true&locale=en&layout=compact" alt="kadeep47" /></p>
+**Research Intern, IIM Visakhapatnam** (Jun – Sep 2023)
+- Scraped and cleaned 20K+ SEC 10-K filings and ran text analytics on the Management Discussion sections ([EDGAR Explorer](https://github.com/kadeep47/EDGAR-Explorer-Analyzing-Management-Discussions-in-10-K-Filings)).
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kadeep47&show_icons=true&locale=en" alt="kadeep47" /></p>
+## Projects
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kadeep47&" alt="kadeep47" /></p>
+| Project | What it is | Stack |
+|---|---|---|
+| [synapse-backend](https://github.com/kadeep47/synapse-backend) | Real-time competitive medical quiz backend: live matches over WebSockets, Elo ratings, leaderboards | FastAPI, PostgreSQL, Redis, Docker |
+| [financial-risk-analytics-platform](https://github.com/kadeep47/financial-risk-analytics-platform) | ALM cash-flow engine plus Basel III liquidity metrics (LCR, NSFR proxies) and stress tests on synthetic data | C++17, Python, pandas |
+| [medmitra](https://github.com/kadeep47/medmitra) | Senior-friendly medicine reminder app with AI schedule parsing and adherence charts | React, TypeScript, Gemini API |
+| [namehunt](https://github.com/kadeep47/namehunt) | Finds new startups from public signals and scores domain-name opportunities | Python, pytest |
+| [CertiLedger](https://github.com/kadeep47/CertiLedger) | Smart contracts for issuing and verifying certificates, with IPFS storage | Solidity, Truffle, Node.js |
+
+## Skills
+
+- **Languages:** Python, C++, SQL, Bash, JavaScript, R, Solidity
+- **AI / ML:** OpenCV, PyTorch, TensorFlow, vLLM, Ollama, LangChain, NumPy, pandas
+- **Backend and data:** Flask, Django, Node.js, REST APIs, PostgreSQL, Dask, Scrapy
+- **Infra:** Docker, Linux, AWS, NVIDIA Jetson
+- **Quant:** multi-threading, Basel III, Asset-Liability Management
+
+B.Tech in Computer Science, IIITDM Kurnool (2024).
