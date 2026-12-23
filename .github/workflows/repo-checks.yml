@@ -6,7 +6,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: bash scripts/check-branch-name.sh "${{ github.head_ref }}"
+      # Through env, not inline: a branch name is untrusted text and could run as code.
+      - run: bash scripts/check-branch-name.sh "$BRANCH"
+        env:
+          BRANCH: ${{ github.head_ref }}
   large-files:
     runs-on: ubuntu-latest
     steps:

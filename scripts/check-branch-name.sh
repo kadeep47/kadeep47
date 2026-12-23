@@ -10,7 +10,7 @@ slug='[a-z0-9]+(-[a-z0-9]+)*'
 base='[a-z0-9]+([.-][a-z0-9]+)*'
 pattern="^(${types})/[0-9]{4}-[0-9]{2}-[0-9]{2}_${base}/${slug}(\.${slug})*$"
 # Long-lived and bot branches are exempt.
-exempt='^(main|dev|dependabot/.+|renovate/.+|gh-pages)$'
+exempt='^(main|master|dev|dependabot/.+|renovate/.+|gh-pages)$'
 
 if [[ "$branch" =~ $exempt || "$branch" =~ $pattern ]]; then
   exit 0
