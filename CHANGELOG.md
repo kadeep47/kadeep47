@@ -2,6 +2,15 @@
 
 Newest first. Headings: Added, Changed, Fixed, Hotfix, Removed. Rejected ideas go in `docs/decisions.md`.
 
+## 2026-12-24
+### Added
+- Project list with one-line descriptions and status, including private projects, plus where each product is deployed.
+- Portfolio and X links.
+- Weekly refresh of live status and recently updated public repos (`refresh-readme` workflow), with tests.
+
+### Removed
+- Stat cards, streak card, view counter, empty Twitter badge and logo wall. The streak host is dead and the Rust logo returned 404.
+
 ## 2026-12-23
 ### Added
 - Tracking files and checks: prompt log, decision log, changelog, `GEMINI.md`, repo-check scripts, CI workflow and PR template.
