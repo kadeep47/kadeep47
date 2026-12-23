@@ -17,3 +17,4 @@ None. Preview by viewing `README.md` on GitHub (or any Markdown preview).
 3. This is public content about me: open a PR and leave it for me to review; never merge or push to `main` yourself.
 4. No tracking pixels or third-party widgets that break or slow the page; prefer plain Markdown.
 5. Branch per change named `<type>/<YYYY-MM-DD>_main/<short-description>`, PR into `main`.
+6. Track everything in git (shared `guides/project-memory.md`): prompts in `docs/prompts/`, decisions and rejections in `docs/decisions.md`, every change and fix in `CHANGELOG.md`. Start from the last handoff; run `bash scripts/check-tracking.sh origin/main` before finishing.
