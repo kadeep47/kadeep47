@@ -25,3 +25,8 @@ jobs:
       - run: bash scripts/check-tracking.sh "origin/$BASE"
         env:
           BASE: ${{ github.base_ref }}
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover tests
