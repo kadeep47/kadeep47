@@ -23,3 +23,7 @@ Preview by viewing `README.md` on GitHub (or any Markdown preview).
 5. Private projects may be listed by name with a one-line description, but never health, money, contacts, job-search or investor repos, and no internal names or details from an employer.
 6. Branch per change named `<type>/<YYYY-MM-DD>_main/<short-description>`, PR into `main`.
 7. Track everything in git (shared `guides/project-memory.md`): prompts in `docs/prompts/`, decisions and rejections in `docs/decisions.md`, every change and fix in `CHANGELOG.md`. Start from the last handoff; run `bash scripts/check-tracking.sh origin/main` before finishing.
+
+## TODO
+
+`TODO.md` tracks this repo's feature and implementation work. Check it before starting work, and keep it current: every entry says why it is needed, when it is needed, and its timeline.
