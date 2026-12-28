@@ -53,7 +53,7 @@ I build software that has to work outside a notebook, and ship side projects acr
 | Portfolio | Vercel | Next.js, TypeScript |
 
 <!-- live:start -->
-**Status on 23 Dec 2026:** 🟢 [Portfolio](https://kumar-akashdeep.vercel.app) · 🟢 [Synapse web app](https://synapse-web-syk3.onrender.com) · 🟢 [Synapse API](https://synapse-api-2wyi.onrender.com/health)
+**Status on 28 Dec 2026:** 🟢 [Portfolio](https://kumar-akashdeep.vercel.app) · 🟢 [Synapse web app](https://synapse-web-syk3.onrender.com) · 🟠 [Synapse API](https://synapse-api-2wyi.onrender.com/health) (not responding)
 <!-- live:end -->
 
 ## Day job
@@ -71,9 +71,9 @@ I build software that has to work outside a notebook, and ship side projects acr
 ## Recently updated public repos
 
 <!-- recent:start -->
-- [namehunt](https://github.com/kadeep47/namehunt) - 23 Dec 2026
-- [medmitra](https://github.com/kadeep47/medmitra) - 23 Dec 2026
-- [fraud_detection_prototype](https://github.com/kadeep47/fraud_detection_prototype) - 16 Dec 2026
-- [EDGAR-Explorer-Analyzing-Management-Discussions-in-10-K-Filings](https://github.com/kadeep47/EDGAR-Explorer-Analyzing-Management-Discussions-in-10-K-Filings) - 10 Dec 2026
-- [CertiLedger](https://github.com/kadeep47/CertiLedger) - 10 Dec 2026
+- [project-tarpit](https://github.com/kadeep47/project-tarpit) - 27 Dec 2026
+- [EDGAR-Explorer-Analyzing-Management-Discussions-in-10-K-Filings](https://github.com/kadeep47/EDGAR-Explorer-Analyzing-Management-Discussions-in-10-K-Filings) - 27 Dec 2026
+- [seekkrrapp](https://github.com/kadeep47/seekkrrapp) - 27 Dec 2026
+- [leetcode_solved](https://github.com/kadeep47/leetcode_solved) - 27 Dec 2026
+- [medmitra](https://github.com/kadeep47/medmitra) - 27 Dec 2026
 <!-- recent:end -->
