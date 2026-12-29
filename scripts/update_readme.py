@@ -53,7 +53,10 @@ def render_live(results, today):
 
 def render_recent(repos):
     # The private check matters if a token with wider access is ever used.
-    shown = [r for r in repos if not (r["private"] or r["fork"] or r["archived"] or r["name"] in SKIP)]
+    shown = [
+        r for r in repos
+        if r.get("pushed_at") and not (r["private"] or r["fork"] or r["archived"] or r["name"] in SKIP)
+    ]
     shown.sort(key=lambda r: r["pushed_at"], reverse=True)
     lines = []
     for repo in shown[:RECENT]:
@@ -71,7 +74,7 @@ def replace_block(text, name, body):
 
 
 def main():
-    with ThreadPoolExecutor() as pool:
+    with ThreadPoolExecutor(max_workers=len(SITES)) as pool:
         up = list(pool.map(is_up, [url for _, url in SITES]))
     results = [(name, url, ok) for (name, url), ok in zip(SITES, up)]
     text = README.read_text(encoding="utf-8")

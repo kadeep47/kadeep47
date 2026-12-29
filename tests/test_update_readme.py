@@ -30,7 +30,8 @@ class ReplaceBlock(unittest.TestCase):
 class RenderRecent(unittest.TestCase):
     def test_private_fork_archived_and_skipped_repos_never_show(self):
         out = u.render_recent([repo("secret", private=True), repo("forked", fork=True),
-                               repo("old", archived=True), repo("kadeep47"), repo("good")])
+                               repo("old", archived=True), repo("kadeep47"),
+                               repo("empty", pushed=None), repo("good")])
         self.assertEqual(out, "- [good](https://github.com/kadeep47/good) - 01 Dec 2026")
 
     def test_newest_first_and_limited(self):
