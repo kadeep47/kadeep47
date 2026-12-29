@@ -33,13 +33,24 @@ _No feature entries yet._
 Implementation work: building, fixing, cleaning up and improving what exists.
 One entry per piece of work, each with why, when and timeline as above.
 
-- [ ] **Codebase cleanup, tech-debt removal and optimisation** — clean up this
-  codebase end to end: remove dead code, duplication and accumulated technical
-  debt from past iterations; check that everything still works and is aligned
-  (build, tests, lint, docs vs behaviour); optimise for better and faster
-  running where it is safe to do so. Record what was changed and verified in
-  this file and `CHANGELOG.md`, tick this box, and only then merge the pull
-  request that introduced this task. Do not merge it before the cleanup is done.
+_No open implementation entries._
+
+## Completed
+
+- [x] **Codebase cleanup, tech-debt removal and optimisation** (2026-12-29) —
+  audited all 19 tracked files, shell scripts, workflows, links, and tests.
+  - Guarded `render_recent()` in `scripts/update_readme.py` against repos with
+    missing/`None` `pushed_at` (with a unit test written first).
+  - Sized `ThreadPoolExecutor(max_workers=len(SITES))` in
+    `scripts/update_readme.py` instead of spawning the default pool size for 3
+    health checks.
+  - Documented the existing `scripts/check-*.sh` scripts in `AGENTS.md`.
+  - Added `*.pyc` and `.env` to `.gitignore`.
+  - Verified: `python3 -m unittest discover -v tests` (8/8 pass),
+    `python3 -m py_compile scripts/update_readme.py tests/test_update_readme.py`,
+    `bash -n scripts/*.sh`, `check-branch-name.sh`, `check-large-files.sh`,
+    `check-tracking.sh origin/main`, local markdown link check (11 files OK),
+    and secret-pattern grep (none found).
   - **Why:** every idea here has gone through multiple iterations and changes
     without a dedicated cleanup pass, so debt and misalignment accumulate.
   - **When:** before the next feature iteration on this repo, or whenever an

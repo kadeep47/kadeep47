@@ -8,10 +8,12 @@ My GitHub profile README: `README.md` here is shown on https://github.com/kadeep
 ## Layout
 - `README.md`: the profile page. Nothing else is rendered. Text between `<!-- live:… -->` and `<!-- recent:… -->` markers is generated; don't edit it by hand.
 - `scripts/update_readme.py`: refreshes those two blocks. `.github/workflows/refresh-readme.yml` runs it every Monday and commits to `main`; it is the only thing that may.
+- `scripts/check-branch-name.sh`, `scripts/check-large-files.sh`, `scripts/check-tracking.sh`: repo checks run by `.github/workflows/repo-checks.yml` on PRs.
 
 ## Commands
 - Refresh the generated parts: `python3 scripts/update_readme.py`
 - Tests: `python3 -m unittest discover tests`
+- Repo checks: `bash scripts/check-branch-name.sh && bash scripts/check-large-files.sh && bash scripts/check-tracking.sh origin/main`
 
 Preview by viewing `README.md` on GitHub (or any Markdown preview).
 
