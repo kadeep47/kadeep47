@@ -2,6 +2,16 @@
 
 Newest first. Headings: Added, Changed, Fixed, Hotfix, Removed. Rejected ideas go in `docs/decisions.md`.
 
+## 2026-12-29
+### Fixed
+- `scripts/update_readme.py`: skip repos with missing or `None` `pushed_at` in `render_recent()` so an empty repo cannot crash sorting with `TypeError` (with regression test).
+
+### Changed
+- `scripts/update_readme.py`: size `ThreadPoolExecutor` to `len(SITES)` instead of the default worker count for 3 health checks.
+- `AGENTS.md`: document the existing `scripts/check-*.sh` scripts under Layout and Commands.
+- `.gitignore`: ignore `*.pyc` and `.env`.
+- `TODO.md`: mark the codebase cleanup pass complete and move it to Completed with verification notes.
+
 ## 2026-12-24
 ### Added
 - Project list with one-line descriptions and status, including private projects, plus where each product is deployed.

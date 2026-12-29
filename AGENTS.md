@@ -8,10 +8,12 @@ My GitHub profile README: `README.md` here is shown on https://github.com/kadeep
 ## Layout
 - `README.md`: the profile page. Nothing else is rendered. Text between `<!-- live:… -->` and `<!-- recent:… -->` markers is generated; don't edit it by hand.
 - `scripts/update_readme.py`: refreshes those two blocks. `.github/workflows/refresh-readme.yml` runs it every Monday and commits to `main`; it is the only thing that may.
+- `scripts/check-branch-name.sh`, `scripts/check-large-files.sh`, `scripts/check-tracking.sh`: repo checks run by `.github/workflows/repo-checks.yml` on PRs.
 
 ## Commands
 - Refresh the generated parts: `python3 scripts/update_readme.py`
 - Tests: `python3 -m unittest discover tests`
+- Repo checks: `bash scripts/check-branch-name.sh && bash scripts/check-large-files.sh && bash scripts/check-tracking.sh origin/main`
 
 Preview by viewing `README.md` on GitHub (or any Markdown preview).
 
@@ -23,3 +25,7 @@ Preview by viewing `README.md` on GitHub (or any Markdown preview).
 5. Private projects may be listed by name with a one-line description, but never health, money, contacts, job-search or investor repos, and no internal names or details from an employer.
 6. Branch per change named `<type>/<YYYY-MM-DD>_main/<short-description>`, PR into `main`.
 7. Track everything in git (shared `guides/project-memory.md`): prompts in `docs/prompts/`, decisions and rejections in `docs/decisions.md`, every change and fix in `CHANGELOG.md`. Start from the last handoff; run `bash scripts/check-tracking.sh origin/main` before finishing.
+
+## TODO
+
+`TODO.md` tracks this repo's feature and implementation work. Check it before starting work, and keep it current: every entry says why it is needed, when it is needed, and its timeline.
